@@ -1,11 +1,11 @@
-- [] Check the basic display for list
-- [] For Manu: display all the @unit for t:gap[@unit='character']
-- [] Dealing with listBibl//@ref for the display of the sigla$
-- [] Indent all the lines:
-     - [] <lb/> one ident 
-     - [] <lg> 2 indents
-     - [] <lg> dans t:div[@xml:lang='tam-tam'] aligned on the epigraphic text
-- [] Dealing with <bibl> not appearing in <note>
-- [] Test with Zotero API. 
-- [] Any attribute value with a _ => transforme as a blank space
-- [] If no content inside the div, no display of the header
+- [ ] Check the basic display for list
+- [ ] For Manu: display all the @unit for t:gap[@unit='character']
+- [ ] Dealing with listBibl//@ref for the display of the sigla$
+- [ ] Indent all the lines:
+     - [ ] <lb/> one ident 
+     - [ ] <lg> 2 indents
+     - [ ] <lg> dans t:div[@xml:lang='tam-tam'] aligned on the epigraphic text
+- [ ] Dealing with <bibl> not appearing in <note>
+- [ ] Test with Zotero API. 
+- [ ] Any attribute value with a _ => transforme as a blank space
+- [ ] If no content inside the div, no display of the header
